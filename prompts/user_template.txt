@@ -1,0 +1,14 @@
+Task: Compare the Swiss and UK dormant-assets acts. 
+Highlight key differences and similarities, grouped into major policy dimensions such as:
+- scope and covered assets,
+- dormancy rules,
+- claimant rights,
+- governance/administration,
+- fund usage, and
+- oversight/enforcement.
+
+Output format:
+- Start with a 1-sentence TL;DR.
+- Then present each dimension as a short paragraph comparing the two jurisdictions.
+- Include (CH, p. X) and (UK, p. Y) citations after every factual claim.
+- If the context doesn’t mention something, write “Not stated in provided text.”
